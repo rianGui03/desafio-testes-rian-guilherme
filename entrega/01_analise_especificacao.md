@@ -1,0 +1,6 @@
+# Análise da especificação
+
+| ID     | Trecho / regra                                | Problema (ambiguidade, lacuna ou inconsistência)                                                                                | Pergunta ao time                         | Premissa adotada                                                                   | Testes afetados |
+| ------ | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------- | --------------- |
+| LAC-01 | RF01 (pracas_pedagio), RF04 (pagina, tamanho) | Os limites dos parâmetros não estão listadas como uma 422, logo, não se sabe se gera 422 em casos de valor-limite incompatível. | Valores fora dos limites deve gerar 422? | Sim, um 422 é válido nesses casos com uma entrada de erro no campo correspondente. |                 |
+| AMB-02 | RN06                                          | RN06.4 não diz se 1000km exato entra no desconto.                                                                               | 1000km exato também tem desconto?        | Sim, pois "a partir de" inclui o valor base.                                       |                 |
